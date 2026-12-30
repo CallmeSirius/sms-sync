@@ -1,0 +1,4 @@
+# 复制本文件为 android/local.properties（该文件已被 .gitignore 忽略），
+# 填入你自己的服务端地址与轻量访问码；不要把真实值提交到公开仓库。
+SMS_BASE_URL=https://your-server.example.com
+SMS_ACCESS_CODE=your-access-code
