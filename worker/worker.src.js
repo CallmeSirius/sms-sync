@@ -1,0 +1,1 @@
+/tmp/ws_part1.txt
