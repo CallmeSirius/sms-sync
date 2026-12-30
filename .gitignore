@@ -1,0 +1,22 @@
+# --- Android / Gradle ---
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/local.properties.*
+!android/local.properties.example
+*.iml
+.idea/
+.DS_Store
+
+# --- Worker / Cloudflare ---
+worker/.wrangler/
+worker/node_modules/
+worker/wrangler.toml
+worker/.env
+worker/.env.*
+!worker/.env.example
+
+# --- Logs / caches ---
+*.log
+.cache/
